@@ -1,0 +1,6 @@
+{
+  "name": "VektorDesk",
+  "description": "Trading signals and automated Pocket Option execution terminal with Demo and Real account tiers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
