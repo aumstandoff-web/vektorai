@@ -1,6 +1,6 @@
 import type {Language, SignalReasonCode} from '../types.ts';
 
-export const REFERRAL_URL = 'http://reg.pocketion.top/';
+export const REFERRAL_URL = 'http://pocketion.top/';
 
 export interface TokenPack {
   tokens: 100 | 200 | 400 | 1000;
